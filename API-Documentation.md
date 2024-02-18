@@ -79,3 +79,57 @@ Response
 
 ###### Status Code
 `500` Failed to send message
+
+## Get user chat
+Get a specific user's chat
+
+### URL
+`GET api/getUserChat`
+
+#### REQUEST BODY ####
+| Parameter | Type | Description |
+|----------|:-------------:|:------|
+|currentUserId|string|The ID of the current user
+|tagNumber|string|Receiver's Tag Number
+|isPsychiatrist|boolean|A boolean value which determines whether the user is a psychiatrist or not
+
+### Success
+Response
+
+### Success
+Response
+
+###### Status Code
+`200` Success
+
+| Parameter | Type | Description |
+|----------|:-------------:|:------|
+|ChatInfo|Object[]|Chat info
+
+Example
+```json
+[
+  {
+    "message": "Hello!",
+    "sender": "You",
+    "time": "10:30 AM",
+    "date": "Today",
+    "read": true,
+    "profilePic": ""
+  },
+  {
+    "message": "Hi there!",
+    "sender": "User",
+    "time": "10:35 AM",
+    "date": "Today",
+    "read": false,
+    "profilePic": ""
+  }
+]
+```
+
+#### Fail
+Response
+
+###### Status Code
+`500` Failed to get user chat
