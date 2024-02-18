@@ -249,3 +249,27 @@ Response
 
 ###### Status Code
 `500` Failed to check
+
+## Save User Tag Number
+Save User Tag Number
+
+### URL
+`POST api/saveUserTagNumber`
+
+#### REQUEST BODY ####
+| Parameter | Type | Description |
+|----------|:-------------:|:------|
+|tagNumber|string|The tag number
+|userId|string|User ID
+
+### Success
+Response
+
+###### Status Code
+`200` Save Tag number successfully
+
+#### Fail
+Response
+
+###### Status Code
+`500` Failed to save Tag number
