@@ -250,6 +250,29 @@ Response
 ###### Status Code
 `500` Failed to check
 
+## Save User Data
+Save User Data
+
+### URL
+`POST api/saveUserData`
+
+#### REQUEST BODY ####
+| Parameter | Type | Description |
+|----------|:-------------:|:------|
+|userId|string|User ID
+
+### Success
+Response
+
+###### Status Code
+`200` Save user data successfully
+
+#### Fail
+Response
+
+###### Status Code
+`500` Failed to save user data
+
 ## Save User Tag Number
 Save User Tag Number
 
