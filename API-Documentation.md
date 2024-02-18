@@ -54,3 +54,28 @@ Response
 
 ###### Status Code
 `500` Failed to send message
+
+## Create psychiatrist chat message
+Create a new psychiatrist chat message.
+
+### URL
+`POST api/createPsychiatristChatMessage`
+
+#### REQUEST BODY ####
+| Parameter | Type | Description |
+|----------|:-------------:|:------|
+|senderId|string|Sender's User ID
+|tagNumber|string|Receiver's Tag Number
+|text|string|Text
+
+### Success
+Response
+
+###### Status Code
+`200` Message sent successfully
+
+#### Fail
+Response
+
+###### Status Code
+`500` Failed to send message
