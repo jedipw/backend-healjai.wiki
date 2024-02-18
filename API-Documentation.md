@@ -96,9 +96,6 @@ Get a specific user's chat
 ### Success
 Response
 
-### Success
-Response
-
 ###### Status Code
 `200` Success
 
@@ -133,3 +130,52 @@ Response
 
 ###### Status Code
 `500` Failed to get user chat
+
+## Get all chat
+Get all chat
+
+### URL
+`GET api/getAllChat`
+
+#### REQUEST BODY ####
+| Parameter | Type | Description |
+|----------|:-------------:|:------|
+|currentUserId|string|The ID of the current user
+
+### Success
+Response
+
+###### Status Code
+`200` Success
+
+| Parameter | Type | Description |
+|----------|:-------------:|:------|
+|ChatInfo|Object[]|Chat info
+
+Example
+```json
+[
+    {
+        "userName": "User #123",
+        "sender": "You",
+        "message": "Hello, how are you?",
+        "time": "Yesterday",
+        "isRead": true,
+        "userId": "abc123"
+    },
+    {
+        "userName": "User #456",
+        "sender": "Dr. Smith",
+        "message": "Good evening!",
+        "time": "Monday",
+        "isRead": false,
+        "userId": "def456"
+    },
+]
+```
+
+#### Fail
+Response
+
+###### Status Code
+`500` Failed to get all chat
