@@ -4,7 +4,7 @@
 Get a boolean value which determines whether the user is a psychiatrist or not.
 
 ### URL
-`GET api/getIsPsychiatrist?userId=123456789`
+`GET api/getIsPsychiatrist`
 
 #### REQUEST PARAMS ####
 | Parameter | Type | Description |
@@ -30,3 +30,27 @@ Response
 
 ###### Status Code
 `500`  Failed to retrieve user data
+
+## Create user chat message
+Create a new user chat message.
+
+### URL
+`POST api/createUserChatMessage`
+
+#### REQUEST BODY ####
+| Parameter | Type | Description |
+|----------|:-------------:|:------|
+|userId|string|User ID
+|text|string|Text
+
+### Success
+Response
+
+###### Status Code
+`200` Message sent successfully
+
+#### Fail
+Response
+
+###### Status Code
+`500` Failed to send message
