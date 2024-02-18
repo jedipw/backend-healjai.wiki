@@ -215,3 +215,37 @@ Response
 `404` User not found
 
 `500` Failed to get user id
+
+## Check if number exists
+Check if the randomly generated tag number exists
+
+### URL
+`GET api/checkIfNumberExists`
+
+#### REQUEST PARAMS ####
+| Parameter | Type | Description |
+|----------|:-------------:|:------|
+|number|string|The tag number
+
+### Success
+Response
+
+###### Status Code
+`200` Success
+
+| Parameter | Type | Description |
+|----------|:-------------:|:------|
+|exists|boolean|Status whether the tag number exists or not
+
+Example
+```json
+{
+    "exists": true
+}
+```
+
+#### Fail
+Response
+
+###### Status Code
+`500` Failed to check
