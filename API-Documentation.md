@@ -86,7 +86,7 @@ Get a specific user's chat
 ### URL
 `GET api/getUserChat`
 
-#### REQUEST BODY ####
+#### REQUEST PARAMS ####
 | Parameter | Type | Description |
 |----------|:-------------:|:------|
 |currentUserId|string|The ID of the current user
@@ -137,7 +137,7 @@ Get all chat
 ### URL
 `GET api/getAllChat`
 
-#### REQUEST BODY ####
+#### REQUEST PARAMS ####
 | Parameter | Type | Description |
 |----------|:-------------:|:------|
 |currentUserId|string|The ID of the current user
@@ -179,3 +179,39 @@ Response
 
 ###### Status Code
 `500` Failed to get all chat
+
+## Get user ID from tag
+Get user ID from tag
+
+### URL
+`GET api/getUserIdFromTag`
+
+#### REQUEST PARAMS ####
+| Parameter | Type | Description |
+|----------|:-------------:|:------|
+|number|string|The tag number
+
+### Success
+Response
+
+###### Status Code
+`200` Success
+
+| Parameter | Type | Description |
+|----------|:-------------:|:------|
+|userId|string|User ID
+
+Example
+```json
+{
+    "userId": "abc123"
+}
+```
+
+#### Fail
+Response
+
+###### Status Code
+`404` User not found
+
+`500` Failed to get user id
